@@ -3,4 +3,4 @@ Welcome to the spring-simplejdbcupdate wiki!
 
 You can also use `SimpleJdbcUpdate` `withoutTableColumnMetaDataAccess()`.
 
-`if(!this.updateLog.isCompiled()) this.updateLog.setDeclaredUpdatingColumns(params);`
+`if(!this.simpleJdbcUpdate.isCompiled()) this.simpleJdbcUpdate.setDeclaredUpdatingColumns(params);`
